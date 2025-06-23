@@ -5,4 +5,4 @@ em C#
 Vá para a pasta '~/Oficina_github/'
 
 3. Adicionar chaves de acesso
-Copie o Arquivo '.env.exemplo'  e preencha com as chaves de acesso.
+Copie o Arquivo ".env.exemplo"  e preencha com as chaves de acesso.
